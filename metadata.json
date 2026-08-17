@@ -1,0 +1,6 @@
+{
+  "name": "Focus - Productivity Portal",
+  "description": "A refined, organic Natural Tones productivity workspace combining daily tasks, upcoming timeline schedules, and rich markdown notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
